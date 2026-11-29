@@ -2,7 +2,7 @@
 
 # Hi, I'm Yumeng He 👋
 
-**PhD Student @ [UCLA AIVC Lab](https://www.math.ucla.edu/aivc/)** · Computer Vision · Graphics · Robotics
+**PhD Student @ [UCLA AIVC Lab](https://www.math.ucla.edu/aivc/)** · Physical AI · Robotics · Computer Vision · Graphics
 
 [![Homepage](https://img.shields.io/badge/Homepage-heyumeng.com-4B8BBE?style=flat-square&logo=googlechrome&logoColor=white)](https://heyumeng.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Yumeng_He-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Yv6Erc0AAAAJ)
