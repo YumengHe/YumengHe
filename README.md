@@ -34,9 +34,3 @@ I work on **physical AI**: articulated & kinematic asset modeling, object/scene 
 | [**Why Simulation?**](https://heyumeng.com/why_simulation/) | Webbook linking AI models to 3D representations, articulated objects, and simulation |
 | [**Fluid-Simulation**](https://github.com/YumengHe/Fluid-Simulation) | 2D fluids in C++/OpenGL: Stable Fluids, SPH, PIC, and APIC side by side |
 | [**Jello Cube**](https://github.com/YumengHe/Simulating-a-Jello-Cube) | 3D mass-spring jello with collisions and Euler / RK4 / implicit integrators |
-
-<div align="center">
-
-💬 Open to research collaborations and industry research internships. Feel free to reach out!
-
-</div>
