@@ -13,11 +13,11 @@
 
 ---
 
-### 🔭 Research
+### 🔭 Research Interests
 
 I work on **physical AI**: articulated & kinematic asset modeling, object/scene generation, physics-based simulation, and real-to-sim pipelines for robot learning.
 
-### ✨ Selected Projects
+### 🧪 Research
 
 | Project | Venue | Links |
 | :-- | :-- | :-- |
@@ -25,6 +25,15 @@ I work on **physical AI**: articulated & kinematic asset modeling, object/scene 
 | **SeeClear** — Transparent Object Depth via Generative Opacification | ECCV 2026 | [Page](https://heyumeng.com/SeeClear-web/) · [Code](https://github.com/YumengHe/SeeClear) |
 | **ArticulateArena** — A Metric for Articulated Kinematics | arXiv 2026 | [Page](https://heyumeng.com/ArticulateArena-web/) · [Code](https://github.com/YumengHe/ArticulateArena) |
 | **Fishbone** — From One 3D Asset to a Million Controllable Edits | arXiv 2026 | [Page](https://heyumeng.com/Fishbone-web/) |
+
+### 🛠️ Tools & Side Projects
+
+| Project | What it is |
+| :-- | :-- |
+| [**JustSlides**](https://github.com/YumengHe/JustSlides) | Agent skill for Claude Code / Codex: topic → click-by-click HTML slide deck with speaker script |
+| [**Why Simulation?**](https://heyumeng.com/why_simulation/) | Webbook linking AI models to 3D representations, articulated objects, and simulation |
+| [**Fluid-Simulation**](https://github.com/YumengHe/Fluid-Simulation) | 2D fluids in C++/OpenGL: Stable Fluids, SPH, PIC, and APIC side by side |
+| [**Jello Cube**](https://github.com/YumengHe/Simulating-a-Jello-Cube) | 3D mass-spring jello with collisions and Euler / RK4 / implicit integrators |
 
 <div align="center">
 
